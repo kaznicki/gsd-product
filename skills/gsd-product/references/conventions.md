@@ -5,6 +5,11 @@ root** (the folder the user is working in; no git repository is required).
 
 ## Helper
 
+**Interpreter:** every command below and in the phase contracts is written
+with `python3`. If `python3` is not on PATH (common on Windows), run it with
+`python` instead; check once with `python --version` (3.9 or newer) and use
+whichever works for the rest of the session.
+
 `python3 -B ~/.claude/skills/gsd-product/scripts/product_state.py <cmd> --repo <absolute project root>`
 
 Commands: `init`, `status`, `route`, `transition`, `check <gate>`, `archive`.

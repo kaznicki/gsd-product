@@ -12,6 +12,8 @@ valid phase. Disk is the only phase memory. Run in the main conversation.
 the user is working in (the current working directory unless they name another).
 Before anything else read `<S>/references/conventions.md`.
 
+Commands below say `python3`; use `python` if `python3` is not on PATH.
+
 Any text the user must send back verbatim goes in its own fenced code block.
 
 ## Status-only mode

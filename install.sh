@@ -7,5 +7,5 @@ mkdir -p "$dest"
 for d in "$here"/skills/*/; do
   n=$(basename "$d"); rm -rf "$dest/$n"; cp -R "$d" "$dest/$n"; echo "installed $n"
 done
-command -v python3 >/dev/null || echo "WARNING: python3 not found; the skills call 'python3' (need 3.9+)."
+command -v python3 >/dev/null || command -v python >/dev/null || echo "WARNING: Python 3.9+ not found on PATH."
 echo "Done. Restart Claude Code, then run /gsd-product in a project folder."

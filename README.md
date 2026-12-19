@@ -6,7 +6,7 @@ Product-management pipeline for Claude Code: frame → research → decide → s
 - Windows: `powershell -ExecutionPolicy Bypass -File install.ps1`
 - macOS/Linux: `sh install.sh`
 
-Or copy every folder in `skills/` into `~/.claude/skills/` by hand. Requires Python 3.9+ as `python3` (stdlib only). Restart Claude Code afterward.
+Or copy every folder in `skills/` into `~/.claude/skills/` by hand. Requires Python 3.9+ (stdlib only) as `python3` or `python`; the skills use whichever exists. Restart Claude Code afterward.
 
 ## Use
 In the folder for one initiative, run `/gsd-product` (or `/gsd-product status`). Work is stored in `.product/`. Phases: `/gsd-product-frame|research|decide|spec|roadmap|comms`.

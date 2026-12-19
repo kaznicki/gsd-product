@@ -9,5 +9,7 @@ foreach ($d in Get-ChildItem $src -Directory) {
   Write-Host "installed $($d.Name)"
 }
 $py = Get-Command python3 -ErrorAction SilentlyContinue
-if (-not $py) { Write-Warning "python3 not found on PATH. The skills call 'python3'; install Python 3.9+ or alias it." }
+$py2 = Get-Command python -ErrorAction SilentlyContinue
+if (-not $py -and -not $py2) { Write-Warning "Python 3.9+ not found on PATH; install it." }
+elseif (-not $py) { Write-Host "Note: only 'python' found; the skills fall back to it automatically." }
 Write-Host "Done. Restart Claude Code, then run /gsd-product in a project folder."
