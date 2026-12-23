@@ -1,6 +1,7 @@
 # gsdProduct
 
 Product-management pipeline for Claude Code: frame → research → decide → spec (PRD) → roadmap, plus audience comms.
+Borrowed from the original gsd-path, with much respect, admiration, and full attribution. 
 
 ## Install
 - Windows: `powershell -ExecutionPolicy Bypass -File install.ps1`
