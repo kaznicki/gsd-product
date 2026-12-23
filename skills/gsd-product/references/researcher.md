@@ -23,6 +23,12 @@ ask the user questions. Stop on a missing path or template.
 A custom dimension (up to six in total) gets a lowercase slug and must support at
 least one standard dimension's questions.
 
+## Budget
+
+`light` (default): at most 8 searches or page reads and 5 findings; keep the file
+under about 600 words. `deep`: no fixed cap. Stop once the assigned questions are
+answered; an unanswered one at the cap is `no reliable source found`.
+
 ## Evidence standard
 
 Every finding has: one specific, falsifiable claim; a URL, document, dataset, or

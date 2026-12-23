@@ -1,32 +1,24 @@
-# <Update type> — <initiative>, <audience>, <YYYY-MM-DD>
+# <Initiative>: <the point, in a few words>
 
-<!-- Written by /gsd-product-comms into .product/comms/. Every claim traces to
-     an approved artifact. Never invent progress, dates, or numbers. -->
+<YYYY-MM-DD> · For <audience>
 
-Audience: <exec | peer product | engineering | design | sales/CS | board | customers>
-Source artifacts: <INTENT.md, SYNTHESIS.md, PRD.md, ROADMAP.md as used>
-Ask: <the decision or action wanted from this audience, or "none, FYI">
+<Summary: two to four sentences. Where things stand, what you recommend or
+decided, and what you need from the reader, with a date if there is one.>
 
-## Headline
+## Why it matters
 
-<One or two sentences with the point first: status, decision, or ask.>
+<One short paragraph: the problem, who has it, and the result we expect.>
 
-## Context
+## Key points
 
-<Only what this audience needs to follow the headline.>
+- <up to four: a finding, decision or tradeoff this reader cares about>
 
-## What changed / what we found
+## Risks
 
-- <point, with its source artifact>
+- <up to three, each with what is being done about it>
 
-## Decisions and tradeoffs
+## What we need from you
 
-- <decision> — over <runner-up> because <reason>
+<The decision or action, its owner and date. For FYI updates, "Next steps".>
 
-## Risks and what we need
-
-- <risk or dependency> — <owner, ask, by when>
-
-## Next
-
-- <next step and date>
+<!-- Sources: INTENT.md, SYNTHESIS.md, PRD.md, ROADMAP.md as used -->

@@ -2,7 +2,8 @@
 
 Turn a raw idea, problem, or request into an approved `INTENT.md`. Run in the
 main conversation; never delegate the interview. Read
-`~/.claude/skills/gsd-product/references/conventions.md` first. `<S>` below means
+`~/.claude/skills/gsd-product/references/conventions.md` first (skip if
+already read in this conversation). `<S>` below means
 `~/.claude/skills/gsd-product`.
 
 ## Entry

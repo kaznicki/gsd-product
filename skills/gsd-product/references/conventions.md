@@ -54,6 +54,13 @@ State is `<phase>/<active|blocked|done>`. Enter the next phase only from a
 in the `--event`, and every artifact downstream of the reopened phase is stale
 until regenerated; say so and list them.
 
+## Writing
+
+Applies to chat and documents. Plain business prose, point first. Say each thing
+once. In chat, keep reports to a few lines, link the file instead of repeating it,
+and describe internal IDs and pipeline terms in ordinary words. Keep document
+sections as short as their content allows; required headings and IDs stay.
+
 ## Rules that apply everywhere
 
 - **The human decides values.** Recommend, then record the ruling verbatim. Never

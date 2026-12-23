@@ -47,10 +47,9 @@ or spawn anything.
      initiative.
 2. Report **Outcome / Review / Next** before running a phase: one line on where we
    are, the artifact link, and what is about to happen.
-3. When a phase finishes, re-run `status` and continue to the next phase if the
-   previous was non-interactive and nothing is blocked. Phases that need the user
-   (frame, decide rulings, spec, roadmap approvals) always stop for them. Never
-   ask for approval twice at one gate.
+3. When a phase finishes, stop. Name the next step and suggest `/clear` then
+   `/gsd-product`, which resumes from disk. Never ask for approval twice at one
+   gate.
 
 ## Other requests the router handles
 
@@ -65,22 +64,6 @@ or spawn anything.
 - **Comms**: `<S>/phases/COMMS.md`, any time after frame is approved.
 - **Helper failure**: print its output verbatim and stop. Do not repair state by
   hand or rerun the same command unchanged.
-
-## Flow at a glance
-
-```
-frame ─▶ research ─▶ decide ─▶ spec ─▶ roadmap ─▶ complete   (standard)
-frame ─────────────────────▶ spec ─▶ roadmap ─▶ complete     (quick)
-         comms: sidecar, any time after frame
-```
-
-| Phase | Interactive? | Output | Gate |
-|-------|--------------|--------|------|
-| frame | yes | `frame/INTENT.md` | `check intent` |
-| research | dispatch, no questions | `research/RESEARCH.md`, `evidence-*.md` | `check research` |
-| decide | rulings only | `research/SYNTHESIS.md` | `check decide` |
-| spec | yes | `spec/PRD.md` | `check spec` |
-| roadmap | yes | `ROADMAP.md` | `check roadmap` |
 
 ## Rules
 

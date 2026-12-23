@@ -2,7 +2,8 @@
 
 Sequence the approved requirements into independently valuable milestones with
 goals and metrics. Run in the main conversation. Read
-`~/.claude/skills/gsd-product/references/conventions.md` first. `<S>` means
+`~/.claude/skills/gsd-product/references/conventions.md` first (skip if
+already read in this conversation). `<S>` means
 `~/.claude/skills/gsd-product`; `<root>` is the project root.
 
 ## Entry

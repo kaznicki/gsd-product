@@ -10,6 +10,7 @@ Or copy every folder in `skills/` into `~/.claude/skills/` by hand. Requires Pyt
 
 ## Use
 In the folder for one initiative, run `/gsd-product` (or `/gsd-product status`). Work is stored in `.product/`. Phases: `/gsd-product-frame|research|decide|spec|roadmap|comms`.
+Research is light by default (up to three researchers, capped searches); ask for `deep` research on big bets.
 
 ## Privacy
 Nothing here phones home. Research uses your Claude session's web search; internal sources come only from what you supply or connect.

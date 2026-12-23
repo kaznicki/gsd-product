@@ -2,7 +2,8 @@
 
 Turn approved intent plus complete evidence into committed decisions in
 `SYNTHESIS.md`. Read `~/.claude/skills/gsd-product/references/conventions.md`
-first. `<S>` means `~/.claude/skills/gsd-product`; `<root>` is the project root.
+first (skip if
+already read in this conversation). `<S>` means `~/.claude/skills/gsd-product`; `<root>` is the project root.
 
 ## Entry
 
@@ -18,7 +19,7 @@ back to research; run `check research` to prove it.
 1. Run `check research` so the decider receives a complete, intentional evidence
    set.
 2. Read `<S>/references/decider.md`. Dispatch one decider with the Agent tool
-   (reasoning-heavy; use the strongest available model), or do it yourself when
+   (on the current model unless the user asks for a stronger one), or do it yourself when
    subagents are unavailable. Give it absolute paths to the role file, INTENT.md,
    RESEARCH.md, every evidence file, `<S>/templates/synthesis.md`, and the output
    `.product/research/SYNTHESIS.md`.

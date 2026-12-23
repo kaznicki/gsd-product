@@ -2,7 +2,8 @@
 
 Dispatch independent researchers and gate their cited evidence. Keep synthesis
 out of this phase. Read `~/.claude/skills/gsd-product/references/conventions.md`
-first. `<S>` means `~/.claude/skills/gsd-product`; `<root>` is the project root.
+first (skip if
+already read in this conversation). `<S>` means `~/.claude/skills/gsd-product`; `<root>` is the project root.
 
 ## Entry
 
@@ -25,7 +26,8 @@ than allowing memory-based citations.
    question text exactly into one `Question assignments` row naming one or more
    dispatched dimensions, each in its own code span.
 2. Dispatch a dimension only when it owns at least one assigned question. Never
-   spawn a researcher to fill a file. Dimensions: `market`, `customers`,
+   spawn a researcher to fill a file. Depth is **light** unless the user asks for
+   `deep`: at most three dispatched dimensions, grouping questions to fit. Dimensions: `market`, `customers`,
    `competitors`, `internal`, `feasibility` (see
    `<S>/references/researcher.md`). Up to six total with custom ones; a custom
    dimension supplements a standard one, never replaces it.
@@ -37,7 +39,7 @@ than allowing memory-based citations.
    up to available capacity. Each brief names: the role file
    `<S>/references/researcher.md`, the dimension, the exact assigned questions,
    absolute paths to INTENT.md, the evidence template `<S>/templates/evidence.md`,
-   any internal sources, and the exact output path
+   any internal sources, the depth (`light` or `deep`), and the exact output path
    `.product/research/evidence-<dimension>.md`. Briefs are independent. Where
    subagents are unavailable, run the dimensions yourself, one at a time, to the
    same standard.
@@ -61,6 +63,8 @@ python3 -B <S>/scripts/product_state.py transition --repo <root> \
 
 Report the outcome, link RESEARCH.md, and list each evidence file with its single
 most decision-relevant finding, one line each. Do not synthesize; decide owns that.
+Then stop: tell the user to run `/clear` and then `/gsd-product` to continue with a
+fresh context (progress is saved on disk).
 
 ## Rules
 

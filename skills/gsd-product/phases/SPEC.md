@@ -2,7 +2,8 @@
 
 Write the PRD: requirements an engineer and designer can build from, traced to
 approved intent. Run in the main conversation. Read
-`~/.claude/skills/gsd-product/references/conventions.md` first. `<S>` means
+`~/.claude/skills/gsd-product/references/conventions.md` first (skip if
+already read in this conversation). `<S>` means
 `~/.claude/skills/gsd-product`; `<root>` is the project root.
 
 ## Entry
